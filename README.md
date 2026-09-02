@@ -1,9 +1,11 @@
-# 🖥️ PC Mania
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="PC Mania" />
+</p>
 
-**Sistema de compra de computadores em Java — modelagem por composição, sem bibliotecas de coleção.**
-
-![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![POO](https://img.shields.io/badge/Orientação_a_Objetos-0D1117?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/Orientação_a_Objetos-0D1117?style=for-the-badge" alt="POO" />
+</p>
 
 Aplicação de console que simula a loja **PC Mania** durante uma promoção de fim de estoque. O cliente escolhe entre três combos de computador, monta um carrinho de tamanho livre e recebe o resumo da compra ao finalizar.
 
